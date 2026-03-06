@@ -1,0 +1,6 @@
+# Requirements for Python CLI Calculator
+
+# This project uses only Python standard library
+# No additional packages required
+
+python>=3.8
